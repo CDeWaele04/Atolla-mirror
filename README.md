@@ -1,6 +1,7 @@
 ## **NEEDED TO RUN**
 1. XAMPP installation  
 2. Compiler of your choice (VSCode works nicely!)
+3. Node.js and React installation
 
 ## **How to run**
 1. Open up XAMPP.  
