@@ -29,3 +29,38 @@ CREATE TABLE tasks (
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
     FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 );
+
+
+//after sending first statements
+ALTER TABLE tasks ADD COLUMN completed TINYINT DEFAULT 0;
+ALTER TABLE tasks 
+ADD COLUMN priority_level VARCHAR(10) NULL AFTER rollover;
+
+ALTER TABLE tasks 
+ADD COLUMN priority_rank INT NULL AFTER priority_level;
+
+ALTER TABLE tasks 
+ADD COLUMN color VARCHAR(20) NULL AFTER priority_rank;
+
+ALTER TABLE tasks 
+ADD COLUMN recurrence_group VARCHAR(64) NULL AFTER color;
+
+ALTER TABLE tasks 
+ADD COLUMN recurrence_type VARCHAR(20) NULL AFTER recurrence_group;
+-- allowed: "daily", "weekly", "monthly", "yearly", "custom_weekly", NULL
+
+ALTER TABLE tasks 
+ADD COLUMN recurrence_interval INT NULL AFTER recurrence_type;
+-- e.g., every 2 days, every 3 weeks
+
+ALTER TABLE tasks 
+ADD COLUMN recurrence_days VARCHAR(32) NULL AFTER recurrence_interval;
+-- comma-separated weekdays for custom weekly: "MON,TUE,FRI"
+
+ALTER TABLE tasks 
+ADD COLUMN recurrence_end DATE NULL AFTER recurrence_days;
+-- optional end date, otherwise generate up to 12 months out
+
+ALTER TABLE tasks 
+ADD COLUMN is_recurring_parent TINYINT(1) DEFAULT 0 AFTER recurrence_end;
+-- identifies the "master" task in the series
