@@ -10,7 +10,7 @@ they please, and not be confined to outside constrains.
 3. Node.js and React installation
 
 ## **How to run**
-1. In backend directory, rename the "dotenv" file to ".env"
+1. In backend directory, rename the "dotenv" file (may be a .txt file on your machine) to ".env" as the FULL name
 2. Open up XAMPP.  
 3. Click **Start** on the Apache server actions.  
 4. Click **Start** on the MySQL server actions, and press **Admin** to open phpMyAdmin.  
