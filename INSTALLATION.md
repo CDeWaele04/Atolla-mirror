@@ -16,3 +16,6 @@
 ## **First time using the database**
 1. Create a new database named `atolla`.  
 2. Run the SQL commands from `sql.txt` in this repository to initialize the database tables.
+3. Follow steps in sql.txt, there is a separation between some lines.
+4. Optional: Feel free to edit .env as you please.
+
