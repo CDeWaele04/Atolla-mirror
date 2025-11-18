@@ -59,5 +59,5 @@ router.post("/login", async (req, res) => {
   }
 });
 
-// ✅ Export as ES module
+// Export as ES module
 export default router;

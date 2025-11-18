@@ -16,5 +16,5 @@ function authenticateToken(req, res, next) {
   });
 }
 
-// ✅ Export as default for ES module
+// Export as default for ES module
 export default authenticateToken;
