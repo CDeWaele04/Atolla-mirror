@@ -1,3 +1,9 @@
+##  **About**
+Atolla is an open source task management web app you can run on your local machine! In order to give users full control 
+of their data, and for simplicity, we are running this on localhost. This also allows a user to edit the software as 
+they please, and not be confined to outside constrains.
+
+## **INSTALLATION** ##
 ## **NEEDED TO RUN**
 1. XAMPP installation  
 2. Compiler of your choice (VSCode works nicely!)
@@ -16,3 +22,5 @@
 ## **First time using the database**
 1. Create a new database named `atolla`.  
 2. Run the SQL commands from `sql.txt` in this repository to initialize the database tables.
+3. Follow steps in sql.txt, there is a separation between some lines.
+4. Optional: Feel free to edit .env as you please.
