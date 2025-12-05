@@ -3,12 +3,6 @@ Atolla is an open source task management web app you can run on your local machi
 of their data, and for simplicity, we are running this on localhost. This also allows a user to edit the software as 
 they please, and not be confined to outside constrains.
 
-## **INSTALLATION** ##
-## **NEEDED TO RUN**
-1. XAMPP installation  
-2. Compiler of your choice (VSCode works nicely!)
-3. Node.js and React installation
-
 ## **Functionalities**
 - Create a new task  
 - Edit an existing task  
@@ -20,6 +14,11 @@ they please, and not be confined to outside constrains.
 - Rollover unfinished tasks to the next day  
 - Use color tags for your tasks
 
+## **INSTALLATION** ##
+## **NEEDED TO RUN**
+1. XAMPP installation  
+2. Compiler of your choice (VSCode works nicely!)
+3. Node.js and React installation
 
 ## **How to run**
 1. In backend directory, rename the "dotenv" file (may be a .txt file on your machine) to ".env" as the FULL name
@@ -37,7 +36,6 @@ they please, and not be confined to outside constrains.
 2. Run the SQL commands from `sql.txt` in this repository to initialize the database tables.
 3. Follow steps in sql.txt, there is a separation between some lines.
 4. Optional: Feel free to edit .env as you please.
-
 
 ## ** Contributors **
 - Musharrat Chowdhury
