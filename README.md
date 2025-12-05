@@ -10,16 +10,16 @@ they please, and not be confined to outside constrains.
 3. Node.js and React installation
 
 ## **Functionalities**
+- Create a new task  
+- Edit an existing task  
+- Delete a task  
+- Mark a task as completed  
+- Set task priority (low / medium / high)  
+- Search for tasks  
+- See tasks by category  
+- Rollover unfinished tasks to the next day  
+- Use color tags for your tasks
 
-. Create a new task
-. Edit an existing task
-. Delete a task
-. Mark a task as completed
-. Set task priority (low / medium / high)
-. Search for tasks
-. See tasks by category 
-. Rollover unfinished tasks to the next day
-. Use color tags for your tasks 
 
 ## **How to run**
 1. In backend directory, rename the "dotenv" file (may be a .txt file on your machine) to ".env" as the FULL name
@@ -40,9 +40,8 @@ they please, and not be confined to outside constrains.
 
 
 ## ** Contributors **
-
-. Musharrat Chowdhury
-. Craig Dewaele
-. Cooper Parks
-. Samah Musleh  
+- Musharrat Chowdhury
+- Craig Dewaele
+- Cooper Parks
+- Samah Musleh  
 
